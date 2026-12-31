@@ -11,7 +11,7 @@ packages/backend/data
 .claude
 biome.json
 Makefile
-CLAUDE.md
+AGENTS.md
 .env.example
 compose.yaml
 fly.toml
