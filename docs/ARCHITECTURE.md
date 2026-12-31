@@ -1,6 +1,6 @@
 # ERDeer architecture
 
-The module-by-module map, the tech decisions and the reasoning behind them. `CLAUDE.md` carries only the rules a
+The module-by-module map, the tech decisions and the reasoning behind them. `AGENTS.md` carries only the rules a
 change must not break and points here for the why. Moved out of `CLAUDE.md` on 2026-10-08.
 
 ## Architecture
